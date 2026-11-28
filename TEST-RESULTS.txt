@@ -1,0 +1,48 @@
+Building for debugging...
+[0/13] Write sources
+[2/13] Write swift-version--1BA0962812E73E12.txt
+[4/15] Compiling SubtitleCore Core.swift
+[5/15] Emitting module SubtitleCore
+[6/16] Wrapping AST for SubtitleCore for debugging
+[8/18] Emitting module SubtitleCoreTests
+[9/18] Compiling SubtitleCoreTests CoreTests.swift
+[10/19] /mnt/data/SubtitlePocket/.build/x86_64-unknown-linux-gnu/debug/SubtitlePocketPackageDiscoveredTests.derived/all-discovered-tests.swift
+[11/19] Write sources
+[12/19] Wrapping AST for SubtitleCoreTests for debugging
+[14/22] Compiling SubtitlePocketPackageDiscoveredTests SubtitleCoreTests.swift
+[15/22] Emitting module SubtitlePocketPackageDiscoveredTests
+[16/22] Compiling SubtitlePocketPackageDiscoveredTests all-discovered-tests.swift
+[17/23] /mnt/data/SubtitlePocket/.build/x86_64-unknown-linux-gnu/debug/SubtitlePocketPackageTests.derived/runner.swift
+[18/23] Write sources
+[19/23] Wrapping AST for SubtitlePocketPackageDiscoveredTests for debugging
+[21/25] Compiling SubtitlePocketPackageTests runner.swift
+[22/25] Emitting module SubtitlePocketPackageTests
+[23/26] Wrapping AST for SubtitlePocketPackageTests for debugging
+[24/26] Write Objects.LinkFileList
+[25/26] Linking SubtitlePocketPackageTests.xctest
+Build complete! (7.77s)
+Test Suite 'All tests' started at 2026-11-28 16:47:08.912
+Test Suite 'debug.xctest' started at 2026-11-28 16:47:08.918
+Test Suite 'CoreTests' started at 2026-11-28 16:47:08.918
+Test Case 'CoreTests.testBlankFrames' started at 2026-11-28 16:47:08.918
+Test Case 'CoreTests.testBlankFrames' passed (0.001 seconds)
+Test Case 'CoreTests.testDuplicatesAndWhitespace' started at 2026-11-28 16:47:08.919
+Test Case 'CoreTests.testDuplicatesAndWhitespace' passed (0.101 seconds)
+Test Case 'CoreTests.testResetAndSession' started at 2026-11-28 16:47:09.020
+Test Case 'CoreTests.testResetAndSession' passed (0.0 seconds)
+Test Case 'CoreTests.testSaveDoesNotDuplicateAndSurvivesHistoryLimit' started at 2026-11-28 16:47:09.020
+Test Case 'CoreTests.testSaveDoesNotDuplicateAndSurvivesHistoryLimit' passed (0.0 seconds)
+Test Case 'CoreTests.testStorageAndCorruption' started at 2026-11-28 16:47:09.020
+Test Case 'CoreTests.testStorageAndCorruption' passed (0.009 seconds)
+Test Case 'CoreTests.testTSV' started at 2026-11-28 16:47:09.029
+Test Case 'CoreTests.testTSV' passed (0.0 seconds)
+Test Suite 'CoreTests' passed at 2026-11-28 16:47:09.029
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.112 (0.112) seconds
+Test Suite 'debug.xctest' passed at 2026-11-28 16:47:09.029
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.112 (0.112) seconds
+Test Suite 'All tests' passed at 2026-11-28 16:47:09.029
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.112 (0.112) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
